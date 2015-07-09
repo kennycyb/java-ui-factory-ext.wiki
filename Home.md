@@ -1,6 +1,11 @@
 Welcome to the java-ui-factory-ext wiki!
 
+Please checkout the sample project at https://github.com/kennycyb/java-ui-factory-sample
+
 # GridView
+
+See https://github.com/kennycyb/java-ui-factory-sample/blob/master/src/main/java/com/github/kennycyb/uifactory/sample/components/ext/GridViewSample.java
+
 ```
 public class Person {
   private String mFirstName;
