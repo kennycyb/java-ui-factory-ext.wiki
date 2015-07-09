@@ -1,7 +1,14 @@
 Welcome to the java-ui-factory-ext wiki!
 
-h1. GridView
+# GridView
 ```
+public class Person {
+  private String mFirstName;
+  private String mLastName;
+
+  // provide getters & setters
+}
+
 @JFrameProperties(frameCloseOperation = FrameCloseOperation.EXIT, height = 600, width = 800, title = "GridViewSample")
 @UiWindowPosition(WindowPosition.CENTER)
 @UiLayout(BorderLayout.class)
